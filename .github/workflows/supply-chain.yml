@@ -107,7 +107,7 @@ jobs:
           timeout: 10m0s
 
       - name: Generate SPDX SBOM
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: ${{ env.SCAN_IMAGE }}
           format: spdx-json
